@@ -1,0 +1,127 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+    color: #333333;
+}
+
+
+.header {
+    background-color: #3f37ff;
+    color: #ffffff;
+    padding: 15px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+.login-container {
+    height: 100vh;
+    background-color: #3f37ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    background-color: #ffffff;
+    width: 320px;
+    padding: 30px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #cccccc;
+    border-radius: 3px;
+}
+
+.login-button {
+    background-color: #ffd500;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.content {
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 5px;
+}
+
+.select-box {
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 3px;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th {
+    background-color: #f4f4f4;
+    padding: 10px;
+    border: 1px solid #dddddd;
+}
+
+table td {
+    padding: 8px;
+    border: 1px solid #dddddd;
+    text-align: center;
+}
+
+
+.present {
+    background-color: #28a745;
+    color: #ffffff;
+    padding: 4px 8px;
+    border-radius: 3px;
+}
+
+.absent {
+    background-color: #dc3545;
+    color: #ffffff;
+    padding: 4px 8px;
+    border-radius: 3px;
+}
+
+
+.report-buttons {
+    margin-bottom: 15px;
+}
+
+.report-buttons button {
+    background-color: #3f37ff;
+    color: #ffffff;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 3px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+.summary-box {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+}
